@@ -1,1 +1,2 @@
 # odin-recipes
+this project will be a simple recipe website and will showcase my skills in html from boilerplate formatting, link, different image types, headings, bold and italics and file path knowledge.
